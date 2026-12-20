@@ -1,4 +1,4 @@
-namespace core;
+namespace render_framebuffer_core;
 
 import std;
 

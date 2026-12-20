@@ -1,7 +1,7 @@
 namespace render_framebuffer;
 
 import std;
-import .internal.core;
+import .internal.render_framebuffer_core;
 
 struct Framebuffer {
     width:       i64 = 0,
@@ -43,6 +43,6 @@ fn attach_target(fb: Framebuffer&, w: i64, h: i64, samples: i64, bpp: i64) -> At
         }
     }
     fb.attachments += 1;
-    fb.total_bytes += core::fb_pixel_bytes(w, h, samples, bpp);
+    fb.total_bytes += render_framebuffer_core::fb_pixel_bytes(w, h, samples, bpp);
     return AttachResult { ok: true, rc: 0, attachments: fb.attachments, total_bytes: fb.total_bytes };
 }
