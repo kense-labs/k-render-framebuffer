@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 离屏帧缓冲附件管理器，强制所有颜色与深度附件具有一致的分辨率与采样数并限制最大附件数(<=8)。",
+  "domain": "附件尺寸匹配、采样匹配与附件数上限共 24 组帧缓冲验证。",
+  "mutant": [
+    "    if w != fb.width || h != fb.height || samples != fb.samples {",
+    "    if w != fb.width || h != fb.height {"
+  ]
+}
