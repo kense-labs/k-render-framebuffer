@@ -1,6 +1,6 @@
 # k-render-framebuffer
 
-K1474 · 离屏绘制目标 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1474 · 离屏绘制目标 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 离屏帧缓冲附件管理器，强制所有颜色与深度附件具有一致的分辨率与采样数并限制最大附件数(<=8)。
 
@@ -11,7 +11,7 @@ K1474 · 离屏绘制目标 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import render_framebuffer;`：
 
 ```sh
-k add kense-labs/k-render-framebuffer --version "^0.1.0"
+k add kense-labs/k-render-framebuffer --version "^0.1.1"
 k lock
 k audit
 ```
