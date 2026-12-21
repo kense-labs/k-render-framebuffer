@@ -18,7 +18,7 @@ struct AttachResult {
     total_bytes: i64  = 0,
 }
 
-fn framebuffer_diagnostic(rc: i64) -> const u8[:] {
+inline fn framebuffer_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_attachment_spec"; }
     if rc == 2 { return "max_attachments_exceeded"; }
@@ -26,7 +26,7 @@ fn framebuffer_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn attach_target(fb: Framebuffer&, w: i64, h: i64, samples: i64, bpp: i64) -> AttachResult {
+inline fn attach_target(fb: Framebuffer&, w: i64, h: i64, samples: i64, bpp: i64) -> AttachResult {
     if w <= 0 || h <= 0 || samples <= 0 || bpp <= 0 {
         return AttachResult { ok: false, rc: 1, .. };
     }
